@@ -1,0 +1,22 @@
+attack-damage: 12.0
+lifesteal-percent: 0.2
+beam-enabled: true
+beam-damage: 14.0
+beam-health-cost: 3.0      # 3.0 = 1.5 hearts
+beam-cooldown-ticks: 30
+beam-range: 20
+beam-kill-credit: true
+kills-per-damage: 5        # +1 damage, max +5
+count-mob-kills: false     # the mod only counts player kills
+aura-enabled: true
+aura1-kills: 50
+aura2-kills: 100
+aura1-regen-ticks: 80
+aura2-regen-ticks: 40
+aura-heal: 1.0
+combat-window-ticks: 160
+resource-pack-url: ""      # optional direct download link, sent to players on join
+
+# Sends the pack stored inside the jar to players on join
+pack-host: ""      # your server's public IP or domain ("localhost" if playing on the same PC)
+pack-port: 8163    # must be open / allocated on your server

@@ -1,0 +1,13 @@
+name: ClownScythe
+version: 1.0.0
+main: me.scythe.ScythePlugin
+api-version: '1.21'
+description: Personal server port of MikrobeKran191's ClownPierce Scythe mod (CC BY-NC-ND 4.0). Do not redistribute.
+commands:
+  clown:
+    description: ClownScythe admin commands
+    usage: "/clown give [player] | enchant <name> <level> | kills <amount> | reload"
+    permission: clownscythe.admin
+permissions:
+  clownscythe.admin:
+    default: op
